@@ -1,0 +1,30 @@
+ <!-- Navigation Bar -->
+ <div class="nav-bar">
+    <img src="/logo/logo.png" alt="Krisiddhi Logo">
+    <div>
+        <a href="index">Home</a>
+        <% if (!currfarmer) { %>
+            <a href="login">Login</a>
+        <% } else { %>
+            <a href="logout">Logout</a>
+        <% } %>
+         
+        <!-- <a href="login">Login</a> -->
+        <a href="about">About Us</a>
+        <a href="/tools">Tools</a>
+        <a href="query">Queries</a>
+    </div>
+      
+<header>
+    <h1>Krisiddhi</h1>
+    <p>Empowering Farmers, Connecting with Consumers</p>
+</header>
+</div>
+
+<% if (locals.error) { %>
+    <div class="container mt-4">
+    <div class="alert alert-danger" role="alert">
+      <%= locals.error  %>
+    </div>
+  </div>
+  <% } %>

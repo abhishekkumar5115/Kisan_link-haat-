@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%-include("./partials/head") %>
+</head>
+<body >
+
+    <%-include("./partials/nav") %>
+    <div class="loginclass">
+
+    <div class="login-container ">
+        <h2>Welcome to Krisiddhi</h2>
+        <p>Login to manage your farm, connect with consumers, and grow your agricultural business.</p>
+
+        <!-- Login Form -->
+        <form action="/login" method="POST">
+            <input type="text" name="Email" placeholder="Example@gmail.com" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <button type="submit" class="login-btn">Login</button>
+        </form>
+    </div>
+    </div>
+    <%-include("./partials/footer") %>
+    <% if (Error) { %>
+        <p style="color: red;"><%= Error %></p>
+    <% } %>
+</body>
+</html>
